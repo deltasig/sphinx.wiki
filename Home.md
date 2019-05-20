@@ -3,6 +3,7 @@
 - Recurring Tasks
     - TODO: [New Member Registration](new-member-registration) - To be done as new members join
     - [Appointments](appointments) - To be done at the end of every semester
+    - TODO: [Semester Management](semester-management) - To be done at the end of every semester
     - TODO: [Recruitment Book](recruitment-book) - To be done at least every year in January
     - TODO: [Room Assignments](room-assignment) - To be done every semester
     - TODO: [Meal Scheduling](meal-scheduling) - To be done every week of the semester
