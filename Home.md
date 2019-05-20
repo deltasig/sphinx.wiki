@@ -1,22 +1,22 @@
 ## Topics
 
-- External Website
-  - [[Home Page|home]] [(external link)][1]
-  - [[Recruitment|home]] [(external link)][2]
-  - [[Scholarships|home]] [(external link)][3]
-  - [[Contacts|home]] [(external link)][4]
-- Internal Website
-  - [Admin] 
-  - [Alumni]
-  - [Edu]
-  - [Incidents]
-  - [Members]
-  - [Service]
-  - [Scholarships]
-  - [Sphinx]
-  - [Work Orders]
-
-[1]: https://www.deltasig-de.org
-[2]: https://www.deltasig-de.org/recruitment
-[3]: https://www.deltasig-de.org/scholarships
-[4]: https://www.deltasig-de.org/contacts
+- Recurring Tasks
+    - TODO: [New Member Registration](new-member-registration) - To be done as new members join
+    - TODO: [Appointments](appointments) - To be done at the end of every semester
+    - TODO: [Recruitment Book](recruitment-book) - To be done at least every year in January
+    - TODO: [Room Assignments](room-assignment) - To be done every semester
+    - TODO: [Meal Scheduling](meal-scheduling) - To be done every week of the semester
+- Undergraduate Roles - Describes duties and responsibilities of different roles
+    - TODO: [Academic Chairman](academic-chair)
+    - TODO: [Directory of Recruitment](director-of-recruitment)
+    - TODO: [House Manager](house-manager)
+    - TODO: [House Steward](house-steward)
+    - TODO: [New Member Educator](new-member-educator)
+    - TODO: [Philanthropy Chair](philanthropy-chair)
+    - TODO: [President](president)
+    - TODO: [Secretary](secretary)
+    - TODO: [Sergeant-at-Arms](sergeant-at-arms)
+    - TODO: [Service Chairman](service-chair)
+    - TODO: [Treasurer](treasurer)
+    - TODO: [Vice President - Growth](vp-growth)
+- TODO: [FAQ](faq)
