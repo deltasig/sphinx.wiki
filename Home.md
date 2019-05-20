@@ -13,7 +13,7 @@
     - TODO: [House Steward](house-steward)
     - TODO: [New Member Educator](new-member-educator)
     - TODO: [Philanthropy Chair](philanthropy-chair)
-    - TODO: [President](president)
+    - [President](president)
     - TODO: [Secretary](secretary)
     - TODO: [Sergeant-at-Arms](sergeant-at-arms)
     - TODO: [Service Chairman](service-chair)
