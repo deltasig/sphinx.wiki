@@ -12,7 +12,7 @@
     - TODO: [Directory of Recruitment](director-of-recruitment)
     - TODO: [House Manager](house-manager)
     - TODO: [House Steward](house-steward)
-    - TODO: [New Member Educator](new-member-educator)
+    - [New Member Educator](new-member-educator)
     - TODO: [Philanthropy Chair](philanthropy-chair)
     - [President](president)
     - [Secretary](secretary)
