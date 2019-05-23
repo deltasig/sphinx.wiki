@@ -9,7 +9,7 @@
     - TODO: [Meal Scheduling](meal-scheduling) - To be done every week of the semester
 - Undergraduate Roles - Describes duties and responsibilities of different roles
     - TODO: [Academic Chairman](academic-chair)
-    - TODO: [Directory of Recruitment](director-of-recruitment)
+    - [Directory of Recruitment](director-of-recruitment)
     - TODO: [House Manager](house-manager)
     - TODO: [House Steward](house-steward)
     - [New Member Educator](new-member-educator)
@@ -19,5 +19,5 @@
     - TODO: [Sergeant-at-Arms](sergeant-at-arms)
     - TODO: [Service Chairman](service-chair)
     - TODO: [Treasurer](treasurer)
-    - TODO: [Vice President - Growth](vp-growth)
+    - [Vice President - Growth](vice-president---growth)
 - TODO: [FAQ](faq)
