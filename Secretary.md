@@ -1,0 +1,22 @@
+## Permissions
+
+- Accounts:
+    - Can create/register new accounts
+    - Can edit individual account information for others members:
+        - Name
+        - Email
+        - Expected Graduation
+        - Pin
+        - Status
+        - Pledge Class
+        - Big Bro
+        - Shirt Size
+        - Dietary Instructions
+        - Majors
+        - Phone Numbers
+        - Addresses
+- Semesters:
+    - Can view, create, and edit semesters
+- Roster: 
+    - Can initiate new members, moving their status from `New Member` to `Active`
+    - Can graduate active members, moving their status from `Active` to `Alumnus` 
