@@ -10,4 +10,4 @@
 - [Sergeant-at-Arms](sergeant-at-arms)
 - [Service Chairman](service-chair)
 - [Treasurer](treasurer)
-- [Vice President - Growth](vp-growth)
+- [Vice President - Growth](vice-president---growth)
