@@ -8,7 +8,7 @@
     - TODO: [Room Assignments](room-assignment) - To be done every semester
     - TODO: [Meal Scheduling](meal-scheduling) - To be done every week of the semester
 - Undergraduate Roles - Describes duties and responsibilities of different roles
-    - TODO: [Academic Chairman](academic-chairman)
+    - [Academic Chairman](academic-chairman)
     - [Directory of Recruitment](director-of-recruitment)
     - TODO: [House Manager](house-manager)
     - TODO: [House Steward](house-steward)
