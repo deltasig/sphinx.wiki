@@ -11,7 +11,7 @@
     - [Academic Chairman](academic-chairman)
     - [Directory of Recruitment](director-of-recruitment)
     - TODO: [House Manager](house-manager)
-    - TODO: [House Steward](house-steward)
+    - [House Steward](house-steward)
     - [New Member Educator](new-member-educator)
     - TODO: [Philanthropy Chair](philanthropy-chairman)
     - [President](president)
