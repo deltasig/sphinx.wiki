@@ -8,16 +8,16 @@
     - TODO: [Room Assignments](room-assignment) - To be done every semester
     - TODO: [Meal Scheduling](meal-scheduling) - To be done every week of the semester
 - Undergraduate Roles - Describes duties and responsibilities of different roles
-    - TODO: [Academic Chairman](academic-chair)
+    - TODO: [Academic Chairman](academic-chairman)
     - [Directory of Recruitment](director-of-recruitment)
     - TODO: [House Manager](house-manager)
     - TODO: [House Steward](house-steward)
     - [New Member Educator](new-member-educator)
-    - TODO: [Philanthropy Chair](philanthropy-chair)
+    - TODO: [Philanthropy Chair](philanthropy-chairman)
     - [President](president)
     - [Secretary](secretary)
     - TODO: [Sergeant-at-Arms](sergeant-at-arms)
-    - TODO: [Service Chairman](service-chair)
+    - TODO: [Service Chairman](service-chairman)
     - TODO: [Treasurer](treasurer)
     - [Vice President - Growth](vice-president---growth)
 - TODO: [FAQ](faq)
