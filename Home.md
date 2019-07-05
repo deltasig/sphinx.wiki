@@ -1,5 +1,6 @@
 ## Topics
 
+- [Frequently Asked Questions (FAQ)](faq)
 - Recurring Tasks
     - TODO: [New Member Registration](new-member-registration) - To be done as new members join
     - [Appointments](appointments) - To be done at the end of every semester
@@ -20,4 +21,3 @@
     - TODO: [Service Chairman](service-chairman)
     - [Treasurer](treasurer)
     - [Vice President - Growth](vice-president---growth)
-- [FAQ](faq)
