@@ -18,6 +18,6 @@
     - [Secretary](secretary)
     - TODO: [Sergeant-at-Arms](sergeant-at-arms)
     - TODO: [Service Chairman](service-chairman)
-    - TODO: [Treasurer](treasurer)
+    - [Treasurer](treasurer)
     - [Vice President - Growth](vice-president---growth)
 - TODO: [FAQ](faq)
