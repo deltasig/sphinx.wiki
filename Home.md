@@ -20,4 +20,4 @@
     - TODO: [Service Chairman](service-chairman)
     - [Treasurer](treasurer)
     - [Vice President - Growth](vice-president---growth)
-- TODO: [FAQ](faq)
+- [FAQ](faq)
