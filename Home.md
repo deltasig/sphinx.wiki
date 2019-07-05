@@ -10,10 +10,10 @@
 - Undergraduate Roles - Describes duties and responsibilities of different roles
     - [Academic Chairman](academic-chairman)
     - [Directory of Recruitment](director-of-recruitment)
-    - TODO: [House Manager](house-manager)
+    - [House Manager](house-manager)
     - [House Steward](house-steward)
     - [New Member Educator](new-member-educator)
-    - TODO: [Philanthropy Chairman](philanthropy-chairman)
+    - [Philanthropy Chairman](philanthropy-chairman)
     - [President](president)
     - [Secretary](secretary)
     - TODO: [Sergeant-at-Arms](sergeant-at-arms)
