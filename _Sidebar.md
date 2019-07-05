@@ -1,5 +1,5 @@
 **Undergraduate Roles**
-- [Academic Chairman](academic-chair)
+- [Academic Chairman](academic-chairman)
 - [Directory of Recruitment](director-of-recruitment)
 - [House Manager](house-manager)
 - [House Steward](house-steward)
