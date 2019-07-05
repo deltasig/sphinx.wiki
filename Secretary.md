@@ -10,7 +10,6 @@
         - Status
         - Pledge Class
         - Big Bro
-        - Shirt Size
         - Dietary Instructions
         - Majors
         - Phone Numbers
