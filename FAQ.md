@@ -13,10 +13,11 @@ If a truly bogus account was inadvertently created, send an email to [Ty][1].
 
 ## How do I report a bug?
 
-Submit a bug report on the [bug reporting page](https://deltasig-de.org/members/bugs/submit).
+Submit a bug report on the [issues page][2].
 
 ## How do I request a new feature?
 
-Send an email to [Ty][1] with the subject "`[SPHINX FEATURE REQUEST]`".
+Submit a feature request on the [issues page][2].
 
 [1]: mailto:tmorrow@mst.edu
+[2]: https://github.com/deltasig/sphinx/issues
