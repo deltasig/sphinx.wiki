@@ -8,7 +8,7 @@
     - TODO: [Recruitment Book](recruitment-book) - To be done at least every year in January
     - TODO: [Room Assignments](room-assignment) - To be done every semester
     - TODO: [Meal Scheduling](meal-scheduling) - To be done every week of the semester
-- Undergraduate Roles - Describes duties and responsibilities of different roles
+- Active Members - Describes duties and responsibilities of different roles
     - [Academic Chairman](academic-chairman)
     - [Directory of Recruitment](director-of-recruitment)
     - [House Manager](house-manager)
@@ -21,3 +21,4 @@
     - [Service Chairman](service-chairman)
     - [Treasurer](treasurer)
     - [Vice President - Growth](vice-president---growth)
+- [Alumni Members](alumni)
