@@ -35,10 +35,9 @@ Let Ty know if any links are broken.
 You will need the following before getting started with coding:
 
 - Visual Studio 2022
-  - In the Visual Studio Installer, you should really only need the following features:
-    - ASP.NET and web development (at the time of writing, this includes IIS Express and SQL Server LocalDB)
-- Git
-  - It would be wise to set up an SSH key
+  - In the Visual Studio Installer, you should really only need "ASP.NET and web development" (at the time of writing, this includes IIS Express and SQL Server LocalDB).
+![image](https://github.com/deltasig/sphinx/assets/1079118/69064d35-3aec-47ed-bbb5-61cc3d695ca7)
+- [Git](https://git-scm.com/) (it would be wise to set up an SSH key)
 - Create a GitHub account and request access to the GitHub group
   - This will let you clone and push branches to this *this* repo rather than from a fork, but either works - your preference.
 
@@ -79,16 +78,21 @@ Changes to the web app involve the following:
   - Commit changes and push branch to GitHub
   - Open pull request and assign Ty
 - Modify existing feature
-  - Make a new branch named `feature/your-new-feature`
+  - Make a new branch named `enhancement/your-change`
   - Add necessary changes where appropriate
   - Test and iterate on changes yourself (involve other members; get their feedback)
   - Commit changes and push branch to GitHub
   - Open pull request and assign Ty
 - Fix bug
-  - Most bugs are display issues and limited to tweaking Views in `Dsp.WebCore`
-  - However, sometimes the issue is related to controller (`Dsp.WebCore`) or business (`Dsp.Services`) logic
-  - Rarely is a bug related to the database
+  - Make a new branch named `bug/the-problem`
+  - Add necessary changes where appropriate
+  - Test and iterate on changes yourself (involve other members; get their feedback)
+  - Commit changes and push branch to GitHub
+  - Open pull request and assign Ty
 
+Most bugs are display issues and limited to tweaking Views in `Dsp.WebCore`
+However, sometimes the issue is related to controller (`Dsp.WebCore`) or business (`Dsp.Services`) logic
+Rarely is a bug related to the database
 
 ## Database Changes
 
