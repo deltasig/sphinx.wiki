@@ -95,8 +95,8 @@ Changes to the web app involve the following:
   - Open pull request and assign Ty
 
 Most bugs are display issues and limited to tweaking Views in `Dsp.WebCore`
-However, sometimes the issue is related to controller (`Dsp.WebCore`) or business (`Dsp.Services`) logic
-Rarely is a bug related to the database
+However, sometimes the issue is related to controller (`Dsp.WebCore`) or business (`Dsp.Services`) logic.
+Rarely is a bug related to the database.
 
 ### Pull Requests
 
