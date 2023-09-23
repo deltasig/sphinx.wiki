@@ -39,7 +39,7 @@
   - Applies to: **everything**
 
 This guide assumes you will use the resources above to fill in knowledge gaps; that is why they are provided.
-Note that as time marches on, the versions in use by this project are not necessarily the version presented in the links above.
+Note that as time marches on, the versions in use by this project may get out of sync with the versions associated with the links above.
 Let Ty know if any links are broken.
 
 
