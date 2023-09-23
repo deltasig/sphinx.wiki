@@ -152,7 +152,7 @@ These changes typically go fast but you may find you want to iterate here to opt
 The existing services are the best guide - please follow how they do things.
 
 
-### Web Changes
+### Web App Changes
 
 Web changes are more time consuming as you have to deal with the models, views, and controllers (this is the MVC design pattern).
 To start, you will want to make sure you can inject any new service you added into your new controller by updating `Program.cs`.
