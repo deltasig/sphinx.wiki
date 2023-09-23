@@ -109,7 +109,8 @@ This allows a review of changes to ensure the following is true:
 - No extraneous changes outside the scope of the pull request (i.e., changing other parts of the app should be in separate pull requests)
 - Your branch has been [**rebased**](https://git-scm.com/book/en/v2/Git-Branching-Rebasing) with any changes to master that were added since you started your work (this can be a non-trivial task, but Ty may take care of this as part of the review process)
 
-WIP pull requests are totally fine, but check these yourself before marking a pull request ready for review.
+Work-in-progress (WIP) pull requests are totally fine, but be sure to check the above bullets yourself before marking a pull request ready for review.
+
 
 ### Database Changes
 
@@ -182,11 +183,13 @@ From there, you will do the following:
 If you're adding a new JavaScript or CSS dependency, this is done through LibMan.
 With respect to custom CSS styling, stick to what Bootstrap has built-in rather than custom stuff, but there are exceptions (i.e., the house diagram).
 
+
 ## Hosting 
 
 The website and database are currently hosted through AWS but this may be changing in the future.
 
 TODO: documentation on how to do this from scratch, however we may be changing hosts soon.
+
 
 ## Deployment
 
