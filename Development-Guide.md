@@ -38,7 +38,7 @@ You will need the following before getting started with coding:
   - In the Visual Studio Installer, you should really only need the following features:
     - ASP.NET and web development (at the time of writing, this includes IIS Express and SQL Server LocalDB)
 - Git
-  - It would be wise 
+  - It would be wise to set up an SSH key
 - Create a GitHub account and request access to the GitHub group
   - This will let you clone and push branches to this *this* repo rather than from a fork, but either works - your preference.
 
@@ -142,7 +142,7 @@ Adding business logic typically involves the following steps:
 2. Add implementation of interface
 
 These changes typically go fast but you may find you want to iterate here to optimize how the methods will be used in the web app.
-95\% of the time, the method you're adding falls into one of four categories: creating, reading, updating, deleting.
+95\% of the time, the method you're adding falls into one of four categories: creating, reading, updating, deleting (CRUD).
 The existing services are the best guide - please follow how they do things.
 
 
@@ -152,3 +152,10 @@ Web changes are more time consuming as you have to deal with the models, views, 
 To start, you will want to make sure you can inject any new service you added into your new controller by updating `Program.cs`.
 From there, you will do the following:
 
+1. Add a new area, controller(s), controller action(s), and/or models as appropriate 
+  - It is probably best to discuss things in an issue before-hand to figure out where things will go
+  - Again, most of what you will likely being doing deals with CRUD and this pattern is pervasive throughout the existing web app code.
+2. Build and debug to test your changes
+
+If you're adding a new JavaScript or CSS dependency, this is done through LibMan.
+With respect to custom CSS styling, stick to what Bootstrap has built-in rather than custom stuff, but there are exceptions (i.e., the house diagram).
