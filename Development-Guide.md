@@ -1,10 +1,113 @@
-## Resources
+## Key Technologies
+
+- [EF Core](https://learn.microsoft.com/en-us/ef/core/) for database design and migration
+  - Defines the database schema and provides C# classes allowing other projects to perform queries and transactions
+  - Applies to: `Dsp.Data`
+- [ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/introduction-to-aspnet-core?view=aspnetcore-7.0) for server-side development
+  - Defines the project architecture (e.g., areas, views, controllers, etc.) and associated routing logic (i.e., what happens when a URL is accessed)
+  - Applies to: `Dsp.WebCore`
+- [Libman](https://learn.microsoft.com/en-us/aspnet/core/client-side/libman/libman-vs?view=aspnetcore-7.0) for client-side development
+  - Used to add JavaScript dependencies for use in the front-end
+  - Applies to: `Dsp.WebCore`
+- [Razor Pages](https://learn.microsoft.com/en-us/aspnet/core/razor-pages/?view=aspnetcore-7.0&tabs=visual-studio) for client-side development
+  - Used for server-side rendering of web pages delivered to the front-end
+  - Applies to: `Dsp.WebCore`
+- [ASP.NET Identity](https://learn.microsoft.com/en-us/aspnet/core/security/authentication/identity?view=aspnetcore-7.0&tabs=visual-studio) for authentication and authorization
+  - Add-on that provides utilities (from database to web app) to handle things like signing in, registering, password reset, determining user roles, and more.
+  - Applies to: **everything**
+- [Service Layer](https://learn.microsoft.com/en-us/aspnet/mvc/overview/older-versions-1/models-data/validating-with-a-service-layer-cs) for server-side development
+  - Used to separate business logic from the web application logic
+  - Applies to: `Dsp.Services`
+- [API](https://learn.microsoft.com/en-us/aspnet/core/web-api/?view=aspnetcore-7.0)
+  - URL endpoints for programmatically accessing data.  Not majorly used but likely to be expanded in the future to support non-human access.
+  - Applies to: `Dsp.WebCore`
+- [Git](https://git-scm.com/book/en/v2)
+  - Git is the version control system used to track changes, and GitHub where the Git repository containing all code is hosted.
+  - Applies to: **everything**
+
+This guide assumes you will use the resources above to fill in knowledge gaps; that is why they are provided.
+Note that as time marches on, the versions in use by this project are not necessarily the version presented in the links above.
+Let Ty know if any links are broken.
 
 
-## Setup
+## Requirements
+
+You will need the following before getting started with coding:
+
+- Visual Studio 2022
+  - In the Visual Studio Installer, you should really only need the following features:
+    - ASP.NET and web development (at the time of writing, this includes IIS Express and SQL Server LocalDB)
+- Git
+  - It would be wise 
+- Create a GitHub account and request access to the GitHub group
+  - This will let you clone and push branches to this *this* repo rather than from a fork, but either works - your preference.
+
+
+## Initial Setup
+
+1. Clone the repository
+2. Open the solution (`Sphinx.sln`) in Visual Studio
+3. Open the Developer PowerShell (Views -> Terminal) and navigate into the `src` directory
+4. Run the update database command to create an empty, local database
+5. Hit the play button to debug
+
+
+## Workflow
+
+Contributions to this repository will require development on separate [branches](https://www.atlassian.com/git/tutorials/using-branches) and a pull request to merge back in.
+This allows a review of changes to ensure the following is true:
+
+- Web app successfully builds and runs
+- Changes adhere to existing patterns, conventions, code style, and UI style
+- Database migrations avoid accidental data loss and follow basic relationship database principles (around [3NF](https://en.wikipedia.org/wiki/Database_normalization#Normal_forms) is about where you should be)
+- No extraneous changes outside the scope of the pull request (i.e., changing other parts of the app should be in separate pull requests)
+- Your branch has been [**rebased**](https://git-scm.com/book/en/v2/Git-Branching-Rebasing) with any changes to master that were added since you started your work (this can be a non-trivial task, but Ty may take care of this as part of the review process)
+
+WIP pull requests are totally fine, but check these yourself before marking a pull request ready for review.
 
 
 ## Database Changes
+
+Database changes are broadly made with the following steps:
+
+1. Modify the entities as you need to (`Dsp.Data.Entities`)
+2. Modify `DspDbContext.OnModelCreating()` accordingly
+3. Run the add migration command
+4. Run the update database command
+
+This process only affects your local development environment.
+Updates to the production database are made separately when publishing to the actual web server- you will likely not need to concern yourself with this.
+
+Note that the following commands are for PowerShell, and Visual Studio should have a built-in Developer PowerShell (Views -> Terminal).
+
+### Add migration command
+
+```ps
+PS > dotnet ef migrations add --project Dsp.Data --context DspDbContext <CamelCasedNameForMigration>
+```
+
+
+### Remove last migration command
+
+Review your newly added migration to ensure it looks correct; if you're not sure, you should ask.
+If you know it isn't right, you should get remove it.
+
+```ps
+PS > dotnet ef migrations remove --project Dsp.Data --context DspDbContext
+```
+
+
+### Update database (local)
+
+Updating your local database actually changes your local database schema to be in line with what `Dsp.Data` expects.
+It does this by running the SQL associated with the content of the `Up()` method of your migration.
+
+```ps
+PS > dotnet ef database update --project Dsp.Data --context DspDbContext
+```
+
+If you try to update the database and it fails, there is either something wrong about your change OR there is an esoteric issue (likely related to scaffolding) and you should ask Ty for help - this is not a trivial thing to debug.
+In either case, you will probably want to remove the migration (previous section).
 
 
 ## Backend Changes
