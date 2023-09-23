@@ -1,6 +1,6 @@
 ## Topics
 
-- [Development Guide](dev-guide)
+- [Development Guide](development-guide)
 - [Frequently Asked Questions (FAQ)](faq)
 - Active Members
     - [Academic Chairman](academic-chairman)
