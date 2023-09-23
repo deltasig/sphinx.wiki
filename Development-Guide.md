@@ -113,7 +113,7 @@ Note that the following commands are for PowerShell, and Visual Studio should ha
 #### Add migration command
 
 ```PowerShell
-PS > dotnet ef migrations add --project Dsp.Data --context DspDbContext CamelCasedNameForYourMigration
+dotnet ef migrations add --project Dsp.Data --context DspDbContext CamelCasedNameForYourMigration
 ```
 
 
@@ -123,7 +123,7 @@ Review your newly added migration to ensure it looks correct; if you're not sure
 If you know it isn't right, you should get remove it.
 
 ```PowerShell
-PS > dotnet ef migrations remove --project Dsp.Data --context DspDbContext
+dotnet ef migrations remove --project Dsp.Data --context DspDbContext
 ```
 
 
@@ -133,7 +133,7 @@ Updating your local database actually changes your local database schema to be i
 It does this by running the SQL associated with the content of the `Up()` method of your migration.
 
 ```PowerShell
-PS > dotnet ef database update --project Dsp.Data --context DspDbContext
+dotnet ef database update --project Dsp.Data --context DspDbContext
 ```
 
 If you try to update the database and it fails, there is either something wrong about your change OR there is an esoteric issue (likely related to scaffolding) and you should ask Ty for help - this is not a trivial thing to debug.
