@@ -51,10 +51,10 @@ You will need the following before getting started with coding:
     ```PowerShell
     dotnet tool install --global dotnet-ef
     ```
-4. Run the [update database command](#update-database) to create an empty, local database
+5. Run the [update database command](#update-database) to create an empty, local database
     - If you have a database backup, you can restore it first before running this command
-5. Hit the play button to debug
-
+6. Right-click `Dsp.WebCore` and select "Set as Startup Project"
+7. Hit the play button at the top to launch the site in debug mode
 
 ## Workflow
 
