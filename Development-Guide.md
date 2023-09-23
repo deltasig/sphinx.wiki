@@ -47,7 +47,12 @@ You will need the following before getting started with coding:
 1. Clone the repository
 2. Open the solution (`Sphinx.sln`) in Visual Studio
 3. Open the Developer PowerShell (Views -> Terminal) and navigate into the `src` directory
-4. Run the update database command to create an empty, local database
+4. Run the following command
+    ```PowerShell
+    dotnet tool install --global dotnet-ef
+    ```
+4. Run the [update database command](#update-database) to create an empty, local database
+    - If you have a database backup, you can restore it first before running this command
 5. Hit the play button to debug
 
 
@@ -127,7 +132,7 @@ dotnet ef migrations remove --project Dsp.Data --context DspDbContext
 ```
 
 
-#### Update database (local)
+#### Update database
 
 Updating your local database actually changes your local database schema to be in line with what `Dsp.Data` expects.
 It does this by running the SQL associated with the content of the `Up()` method of your migration.
