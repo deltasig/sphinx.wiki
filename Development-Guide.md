@@ -1,3 +1,5 @@
+[TOC]
+
 ## Key Technologies
 
 - [EF Core](https://learn.microsoft.com/en-us/ef/core/) for database design and migration
@@ -94,7 +96,8 @@ Most bugs are display issues and limited to tweaking Views in `Dsp.WebCore`
 However, sometimes the issue is related to controller (`Dsp.WebCore`) or business (`Dsp.Services`) logic
 Rarely is a bug related to the database
 
-## Database Changes
+
+### Database Changes
 
 Database changes are broadly made with the following steps:
 
@@ -108,14 +111,15 @@ Updates to the production database are made separately when publishing to the ac
 
 Note that the following commands are for PowerShell, and Visual Studio should have a built-in Developer PowerShell (Views -> Terminal).
 
-### Add migration command
+
+#### Add migration command
 
 ```PowerShell
 PS > dotnet ef migrations add --project Dsp.Data --context DspDbContext CamelCasedNameForYourMigration
 ```
 
 
-### Remove last migration command
+#### Remove last migration command
 
 Review your newly added migration to ensure it looks correct; if you're not sure, you should ask.
 If you know it isn't right, you should get remove it.
@@ -125,7 +129,7 @@ PS > dotnet ef migrations remove --project Dsp.Data --context DspDbContext
 ```
 
 
-### Update database (local)
+#### Update database (local)
 
 Updating your local database actually changes your local database schema to be in line with what `Dsp.Data` expects.
 It does this by running the SQL associated with the content of the `Up()` method of your migration.
@@ -138,7 +142,7 @@ If you try to update the database and it fails, there is either something wrong 
 In either case, you will probably want to remove the migration (previous section).
 
 
-## Service Layer Changes
+### Service Layer Changes
 
 Adding business logic typically involves the following steps:
 
@@ -150,7 +154,7 @@ These changes typically go fast but you may find you want to iterate here to opt
 The existing services are the best guide - please follow how they do things.
 
 
-## Web Changes
+### Web Changes
 
 Web changes are more time consuming as you have to deal with the models, views, and controllers (this is the MVC design pattern).
 To start, you will want to make sure you can inject any new service you added into your new controller by updating `Program.cs`.
