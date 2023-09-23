@@ -83,7 +83,7 @@ Note that the following commands are for PowerShell, and Visual Studio should ha
 ### Add migration command
 
 ```ps
-PS > dotnet ef migrations add --project Dsp.Data --context DspDbContext <CamelCasedNameForMigration>
+PS > dotnet ef migrations add --project Dsp.Data --context DspDbContext CamelCasedNameForYourMigration
 ```
 
 
