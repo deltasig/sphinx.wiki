@@ -2,10 +2,6 @@
 
 - [Development Guide](dev-guide)
 - [Frequently Asked Questions (FAQ)](faq)
-- Recurring Tasks
- 
-    
-    
 - Active Members
     - [Academic Chairman](academic-chairman)
     - [Directory of Recruitment](director-of-recruitment)
