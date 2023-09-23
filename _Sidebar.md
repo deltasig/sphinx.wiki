@@ -1,3 +1,6 @@
+- [Development Guide](dev-guide)
+- [FAQ](faq)
+
 **Undergraduate Roles**
 - [Academic Chairman](academic-chairman)
 - [Directory of Recruitment](director-of-recruitment)
