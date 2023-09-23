@@ -66,6 +66,30 @@ This allows a review of changes to ensure the following is true:
 WIP pull requests are totally fine, but check these yourself before marking a pull request ready for review.
 
 
+## How to make changes
+
+Changes to the web app involve the following:
+
+- Add new feature
+  - Make a new branch named `feature/your-new-feature`
+  - Add migrations to database change(s)
+  - Add new business logic to `Dsp.Services`
+  - Add controllers and views to `Dsp.WebCore`
+  - Test and iterate on changes yourself (involve other members; get their feedback)
+  - Commit changes and push branch to GitHub
+  - Open pull request and assign Ty
+- Modify existing feature
+  - Make a new branch named `feature/your-new-feature`
+  - Add necessary changes where appropriate
+  - Test and iterate on changes yourself (involve other members; get their feedback)
+  - Commit changes and push branch to GitHub
+  - Open pull request and assign Ty
+- Fix bug
+  - Most bugs are display issues and limited to tweaking Views in `Dsp.WebCore`
+  - However, sometimes the issue is related to controller (`Dsp.WebCore`) or business (`Dsp.Services`) logic
+  - Rarely is a bug related to the database
+
+
 ## Database Changes
 
 Database changes are broadly made with the following steps:
@@ -110,8 +134,21 @@ If you try to update the database and it fails, there is either something wrong 
 In either case, you will probably want to remove the migration (previous section).
 
 
-## Backend Changes
+## Service Layer Changes
+
+Adding business logic typically involves the following steps:
+
+1. Add interface
+2. Add implementation of interface
+
+These changes typically go fast but you may find you want to iterate here to optimize how the methods will be used in the web app.
+95\% of the time, the method you're adding falls into one of four categories: creating, reading, updating, deleting.
+The existing services are the best guide - please follow how they do things.
 
 
-## UI Changes
+## Web Changes
+
+Web changes are more time consuming as you have to deal with the models, views, and controllers (this is the MVC design pattern).
+To start, you will want to make sure you can inject any new service you added into your new controller by updating `Program.cs`.
+From there, you will do the following:
 
