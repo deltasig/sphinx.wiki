@@ -1,4 +1,4 @@
-[Development Guide](dev-guide)
+[Development Guide](development-guide)
 
 [FAQ](faq)
 
