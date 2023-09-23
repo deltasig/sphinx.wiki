@@ -1,13 +1,13 @@
-- [Development Guide](dev-guide)
-- [FAQ](faq)
+[Development Guide](dev-guide)
+[FAQ](faq)
 
-**Undergraduate Roles**
+**Active Members**
+
 - [Academic Chairman](academic-chairman)
 - [Directory of Recruitment](director-of-recruitment)
 - [House Manager](house-manager)
 - [House Steward](house-steward)
 - [New Member Educator](new-member-educator)
-- [Philanthropy Chairman](philanthropy-chairman)
 - [President](president)
 - [Secretary](secretary)
 - [Sergeant-at-Arms](sergeant-at-arms)
