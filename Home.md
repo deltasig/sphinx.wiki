@@ -1,5 +1,6 @@
 ## Topics
 
+- [Development Guide](dev-guide)
 - [Frequently Asked Questions (FAQ)](faq)
 - Recurring Tasks
     - TODO: [New Member Registration](new-member-registration) - To be done as new members join
