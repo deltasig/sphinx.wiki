@@ -118,7 +118,7 @@ Note that the following commands are for PowerShell, and Visual Studio should ha
 #### Add migration command
 
 ```PowerShell
-dotnet ef migrations add --project Dsp.Data --context DspDbContext CamelCasedNameForYourMigration
+dotnet ef migrations add --startup-project Dsp.WebCore --project Dsp.Data --context DspDbContext CamelCasedNameForYourMigration
 ```
 
 
@@ -128,7 +128,7 @@ Review your newly added migration to ensure it looks correct; if you're not sure
 If you know it isn't right, you should get remove it.
 
 ```PowerShell
-dotnet ef migrations remove --project Dsp.Data --context DspDbContext
+dotnet ef migrations remove --startup-project Dsp.WebCore --project Dsp.Data --context DspDbContext
 ```
 
 
