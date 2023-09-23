@@ -165,3 +165,16 @@ From there, you will do the following:
 
 If you're adding a new JavaScript or CSS dependency, this is done through LibMan.
 With respect to custom CSS styling, stick to what Bootstrap has built-in rather than custom stuff, but there are exceptions (i.e., the house diagram).
+
+## Hosting 
+
+The website and database are currently hosted through AWS but this may be changing in the future.
+
+TODO: documentation on how to do this from scratch, however we may be changing hosts soon.
+
+## Deployment
+
+Deployment requires access to the hosting server.
+With that, the current workflow is to right-click on the web project and select Publish (having filled in the necessary information).
+
+Long-term, I want to set up a GitHub Action to automatically publish.
