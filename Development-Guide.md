@@ -1,5 +1,3 @@
-[TOC]
-
 ## Key Technologies
 
 - [EF Core](https://learn.microsoft.com/en-us/ef/core/) for database design and migration
