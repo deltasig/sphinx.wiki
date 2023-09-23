@@ -1,3 +1,16 @@
+## Contents
+
+- [Key Technologies](#key-technologies)
+- [Requirements](#requirements)
+- [Initial Setup](#initial-setup)
+- [Workflow](#workflow)
+    - [Pull Requests](#pull-requests)
+    - [Database Changes](#database-changes)
+    - [Service Layer Changes](#service-layer-changes)
+    - [Web App Changes](#web-app-changes)
+- [Hosting](#hosting)
+- [Deployment](#deployment)
+
 ## Key Technologies
 
 - [EF Core](https://learn.microsoft.com/en-us/ef/core/) for database design and migration
