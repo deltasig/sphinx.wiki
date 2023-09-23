@@ -82,7 +82,7 @@ Note that the following commands are for PowerShell, and Visual Studio should ha
 
 ### Add migration command
 
-```ps
+```PowerShell
 PS > dotnet ef migrations add --project Dsp.Data --context DspDbContext CamelCasedNameForYourMigration
 ```
 
@@ -92,7 +92,7 @@ PS > dotnet ef migrations add --project Dsp.Data --context DspDbContext CamelCas
 Review your newly added migration to ensure it looks correct; if you're not sure, you should ask.
 If you know it isn't right, you should get remove it.
 
-```ps
+```PowerShell
 PS > dotnet ef migrations remove --project Dsp.Data --context DspDbContext
 ```
 
@@ -102,7 +102,7 @@ PS > dotnet ef migrations remove --project Dsp.Data --context DspDbContext
 Updating your local database actually changes your local database schema to be in line with what `Dsp.Data` expects.
 It does this by running the SQL associated with the content of the `Up()` method of your migration.
 
-```ps
+```PowerShell
 PS > dotnet ef database update --project Dsp.Data --context DspDbContext
 ```
 
