@@ -138,7 +138,7 @@ Updating your local database actually changes your local database schema to be i
 It does this by running the SQL associated with the content of the `Up()` method of your migration.
 
 ```PowerShell
-dotnet ef database update --project Dsp.Data --context DspDbContext
+dotnet ef database update --project Dsp.Data --context DspDbContext --connection "Server=(localdb)\mssqllocaldb;Database=dspdb"
 ```
 
 If you try to update the database and it fails, there is either something wrong about your change OR there is an esoteric issue (likely related to scaffolding) and you should ask Ty for help - this is not a trivial thing to debug.
