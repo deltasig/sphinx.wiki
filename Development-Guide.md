@@ -59,7 +59,7 @@ You will need the following before getting started with coding:
 
 1. Clone the repository
 2. Open the solution (`Sphinx.sln`) in Visual Studio
-3. Open the Developer PowerShell (Views -> Terminal) and navigate into the `src` directory
+3. Open the Developer PowerShell (View -> Terminal) and navigate into the `src` directory
 4. Run the following command
     ```PowerShell
     dotnet tool install --global dotnet-ef
